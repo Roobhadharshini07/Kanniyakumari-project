@@ -1,32 +1,32 @@
-# React + TypeScript + Vite
+# Kanniyakumari Village Care — DRDA Officer Panel
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React + TypeScript dashboard for District Rural Development Agency (DRDA) officers in Kanniyakumari to monitor village infrastructure needs, track priority works, manage government scheme funds, and generate reports.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **District & Block Overview**: Filter metrics and works by block and infrastructure category (`Water Needs`, `Roads`, `Drainage`, `Solar Lights`, `Urgent Only`).
+- **Priority Actions**: Track urgent and delayed works, inspect impact scores, and update action status or assign engineers via the Fix Now modal.
+- **Village Needs**: Browse and filter panchayat-level infrastructure gaps and funding statuses.
+- **Government Funds**: Monitor scheme allocations, utilization percentages, active projects, and pending applications.
+- **Ask AI Helper & PDF Report**: Interactive assistant view and printable PDF report modal.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** + **TypeScript**
+- **Vite**
+- **Tailwind CSS**
+- **Lucide React** icons
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Available Scripts
+
+- `npm run dev` — Start the Vite development server
+- `npm run build` — Type-check with `tsc -b` and build for production into `dist/`
+- `npm run lint` — Run Oxlint across the project
+- `npm run preview` — Preview the production build locally
